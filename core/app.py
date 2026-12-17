@@ -15,8 +15,8 @@ st.title("CU AI Agent")
 st.caption("Chat with your deployed AI agent")
 
 # AWS configuration
-AWS_REGION = st.secrets["AWS_REGION"]
-DEFAULT_HARNESS_ARN = st.secrets["AGENTCORE_HARNESS_ARN"]
+AWS_REGION = st.secrets["AWS_REGION"] # Note that this has been deliberately corrupted
+DEFAULT_HARNESS_ARN = st.secrets["AGENTCORE_HARNESS_ARN"] # Note that this has been deliberately corrupted
 
 # Create a reusable AWS client
 @st.cache_resource
@@ -87,12 +87,12 @@ if prompt:
                 runtimeSessionId=st.session_state.runtime_session_id,
                 model={
                     "bedrockModelConfig": {
-                        "modelId": xxxxx,
+                        "modelId": "amazon.nova-pro-v1:0",
                         "apiFormat": "converse_stream",
                         "additionalParams": {
                             "guardrailConfig": {
                                 "guardrailIdentifier": (
-                                    xxxxx
+                                    "arn:aws:bedrock-agentcore:eu-west-2:040829703525:harness/cuaws_aiagentgen-tBwj8mov39"
                                 ),
                                 "guardrailVersion": "1",
                                 "trace": "enabled_full",
