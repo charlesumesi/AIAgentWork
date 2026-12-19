@@ -92,7 +92,7 @@ if prompt:
                         "additionalParams": {
                             "guardrailConfig": {
                                 "guardrailIdentifier": (
-                                    "arn:aws:bedrock:eu-west-2:040829703525:guardrail-profile/uk.guardrail.v1:0"
+                                    "arn:aws:bedrock:eu-west-2:040829703525:guardrail/risigjr6g9it"
                                 ),
                                 "guardrailVersion": "1",
                                 "trace": "enabled_full",
