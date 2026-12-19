@@ -92,7 +92,7 @@ if prompt:
                         "additionalParams": {
                             "guardrailConfig": {
                                 "guardrailIdentifier": (
-                                    "arn:aws:bedrock-agentcore:eu-west-2:040829703525:harness/cuaws_aiagentgen-tBwj8mov39"
+                                    "arn:aws:bedrock:eu-west-2:040829703525:guardrail-profile/uk.guardrail.v1:0"
                                 ),
                                 "guardrailVersion": "1",
                                 "trace": "enabled_full",
